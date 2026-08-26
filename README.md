@@ -1,4 +1,4 @@
-# Trabalho POO - Cadastro de Usuario
+# POO - Gerenciador Inteligente de Tarefas
 
 Base full-stack simples: backend Python (FastAPI + SQLAlchemy), frontend Vue 3 (Vite) e banco SQLite.
 
